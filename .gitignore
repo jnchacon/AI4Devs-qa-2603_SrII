@@ -26,3 +26,9 @@ yarn-error.log*
 .vscode
 
 # .env
+
+# User files
+.user/
+
+# Agents
+.agents/
